@@ -8,7 +8,7 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/zombox0633/go_fiber_api/src/config"
+	"github.com/zombox0633/go_fiber_api/config"
 )
 
 func main() {
